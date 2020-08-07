@@ -40,4 +40,5 @@ fim
 ## Exemplo de algoritmo representado por fluxogramas
 
 Suponha que desejamos escrever um algoritmos para resolver o mesmo problema apresentado anteriormente, porém utilizando um fluxograma. Nosso algoritmo poderia ser representado da seguinte forma:
- 
+
+![Exemplo de algoritmo representado por fluxograma](https://github.com/vibonadia/APO-IFSP/blob/master/Imagens/exemplo-fluxograma.png)
