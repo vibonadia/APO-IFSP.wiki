@@ -102,9 +102,9 @@ fim
 
 # Seleção de múltipla escolha
 
-> Se amanhã tempo estiver chuvoso, vou ficar em casa. Se estiver ensolarado, irei dar uma volta no parque. Se estiver nublado, irei dar uma volta pelo bairro.
+> Se amanhã o tempo estiver chuvoso, vou ficar em casa. Se estiver ensolarado, irei dar uma volta no parque. Se estiver nublado, irei dar uma volta pelo bairro.
 
-As vezes temos um conjunto de valores discretos que precisam ser testados e ações diferentes são associadas a esses valores. Por exemplo, como escrever um algoritmo que determina se um determinada letra do alfabeto é vogal ou consoante? Podemos escrever esse algoritmo usando se...senão? Sim. Porém o comando de múltipla escolha nos fornece uma sintaxe mais simples. O comando **escolha** avalia o conteúdo de uma variável e caso o conteúdo corresponda a alguma opção descrita, então os comandos correspondentes a esta opção são executados. Além de especificar possíveis valores que a variável pode assumir, também é possível especificar, através da cláusula `caso contrário`  um conjunto de comandos que serão executados quando a variável não corresponde a nenhum dos valores fornecidos.
+As vezes temos um conjunto de valores discretos que precisam ser testados e ações diferentes são associadas a esses valores. Por exemplo, como escrever um algoritmo que determina se uma letra do alfabeto é vogal ou consoante? Podemos escrever esse algoritmo usando se...senão? Sim. Porém o comando de múltipla escolha, representado pela palavra **escolha**, nos fornece uma sintaxe mais simples. Este comando avalia o conteúdo de uma variável e, caso o conteúdo corresponda a alguma opção listada após a palavra-chave `caso`, então os comandos correspondentes a esta opção são executados. Além de especificar possíveis valores que a variável pode assumir, também é possível especificar um conjunto de comandos que serão executados quando a variável não corresponde a nenhum dos valores fornecidos. Para isso usamos a palavra-chave `caso contrário`  .
 
 ```
 escolha x
@@ -114,6 +114,9 @@ escolha x
     caso contrário: <comando 4>;
 fimescolha;
 ```
+
+No exemplo acima, caso o conteúdo da variável `x` seja igual ao valor` <opção 1>`, então o `<comando 1>` será executado; caso contrário os outros casos serão inspecionados até que uma igualdade seja encontrada ou terminarem os casos. 
+
 ## Exemplo de uso do comando escolha
 
 O algoritmo a seguir recebe como entrada um número e exibe o dia correspondente da semana (por exemplo: 1-Domingo, 2- Segunda, etc). Se o usuário informa um valor inválido o programa exibe a mensagem "valor inválido".
