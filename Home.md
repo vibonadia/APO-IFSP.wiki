@@ -7,7 +7,7 @@ A disciplina permite o desenvolvimento do raciocínio lógico por meio do formal
 * Tipos de Dados Básicos.
 * Identificadores.
 * Operadores Aritméticos, Relacionais e Lógicos.
-* Expressões Lógicas e Aritméticas.# 
+* Expressões Lógicas e Aritméticas. 
 * Programação sequencial. 
 * Instruções de seleção (desvios).
 * Instruções de repetição (laços).
