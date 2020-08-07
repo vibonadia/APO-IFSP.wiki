@@ -22,3 +22,22 @@ Um algoritmo nada mais é que uma "receita" que permite resolver um dado problem
 * **Pseudocódigo ou Portugol:** A solução é expressa por meio de regras pré-definidas.
 
 Nesta disciplina iremos estudar conceitos de programação e representaremos os algoritmos através de **Pseudocódigo** (seguiremos a sintaxe apresentada no livro "_Lógica de Programação_" dos autores André Luiz Villar Forbellone e Henri Frederico Eberspacher) ou **fluxogramas**.
+
+## Exemplo de algoritmo escrito em pseudocódigo
+
+Suponha que desejamos receber dois números do usário, multiplicar os números e exibir o resultado. Podemos escrever um algoritmo em pseudocódigo para este problema da seguinte forma:
+
+```
+inicio
+    inteiro: n1, n2, multiplicacao;
+    escreva (“Digite dois números”)
+    leia (n1, n2)
+    multiplicacao ← n1 * n2
+    escreva (“Multiplicação = ”, multiplicacao)
+fim
+```
+
+## Exemplo de algoritmo representado por fluxogramas
+
+Suponha que desejamos escrever um algoritmos para resolver o mesmo problema apresentado anteriormente, porém utilizando um fluxograma. Nosso algoritmo poderia ser representado da seguinte forma:
+ 
