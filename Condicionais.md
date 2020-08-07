@@ -99,3 +99,40 @@ inicio
 fim
 
 ```
+
+# Seleção de múltipla escolha
+
+> Se amanhã tempo estiver chuvoso, vou ficar em casa. Se estiver ensolarado, irei dar uma volta no parque. Se estiver nublado, irei dar uma volta pelo bairro.
+
+As vezes temos um conjunto de valores discretos que precisam ser testados e ações diferentes são associadas a esses valores. Por exemplo, como escrever um algoritmo que determina se um determinada letra do alfabeto é vogal ou consoante? Podemos escrever esse algoritmo usando se...senão? Sim. Porém o comando de múltipla escolha nos fornece uma sintaxe mais simples. O comando **escolha** avalia o conteúdo de uma variável e caso o conteúdo corresponda a alguma opção descrita, então os comandos correspondentes a esta opção são executados. Além de especificar possíveis valores que a variável pode assumir, também é possível especificar, através da cláusula `caso contrário`  um conjunto de comandos que serão executados quando a variável não corresponde a nenhum dos valores fornecidos.
+
+```
+escolha x
+    caso <opção 1>: <comando 1>;
+    caso <opção 2>: <comando 2>;
+    caso <opção 3>: <comando 3>;
+    caso contrário: <comando 4>;
+fimescolha;
+```
+## Exemplo de uso do comando escolha
+
+O algoritmo a seguir recebe como entrada um número e exibe o dia correspondente da semana (por exemplo: 1-Domingo, 2- Segunda, etc). Se o usuário informa um valor inválido o programa exibe a mensagem "valor inválido".
+
+```
+inicio
+    inteiro: dia;
+    escreva (“informe um número de 1 até 7”);
+    leia(dia);
+    escolha dia
+        caso 1: escreva ("domingo");
+        caso 2: escreva ("segunda-feira");
+        caso 3: escreva ("terça-feira");
+        caso 4: escreva ("quarta-feira");
+        caso 5: escreva ("quinta-feira");
+        caso 6: escreva ("sexta-feira");
+        caso 7: escreva ("sábado");
+        caso contrário: escreva ("valor inválido");
+    fimescolha;
+fim.
+```
+
