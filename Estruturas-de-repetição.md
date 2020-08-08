@@ -25,13 +25,15 @@ O exemplo anterior funciona, porém não é muito prático. Podemos resolver est
 Esta estrutura possui a seguinte sintaxe:
 
 ```
-enquanto <condição> faça
+enquanto <condição> faça:
     comando1;
     comando2;
-    … 
+    ...
 fimenquanto;
 ```
 No exemplo acima, enquanto a `<condição>` for verdadeira os comandos 1, 2, ... serão executados. É importante lembrar que todo laço de repetição deve ter um ponto de parada​, caso contrário, ele será executado eternamente. Para que o laço não execute eternamente, o bloco de sentenças precisa modificar o estado do sistema de forma a afetar justamente as características testadas na condição. Por exemplo, se eu vou executar um trecho de código cuja condição é: `enquanto contador <= 10 faça`, o valor da variável `contador` deve ser alterado dentro do trecho que é repetido.
+
+## Exemplo de uso da estrutura de repetição com teste no início
 
 Podemos reescrever nosso algoritmo da tabuada usando comandos de repetição da seguinte forma:
 
@@ -41,9 +43,9 @@ início
     contador = 1;
     leia(numero);
     enquanto contador <= 10 faça:
-        escreva(numero * contador)
+        escreva(numero * contador);
         contador = contador + 1;
-    fimpara.
+    fimenquanto.
 fim.
 ```
 
@@ -61,6 +63,9 @@ até <condição>;
 ```
 No exemplo acima, os comandos 1, 2, ... serão executados até que `<condição>` se torne **verdadeira**.
 
+
+## Exemplo de uso da estrutura de repetição com teste no final
+
 Podemos reescrever nosso algoritmo da tabuada usando este comando da seguinte forma:
 
 ```
@@ -70,15 +75,44 @@ início
 
     leia(numero);
     repita
-    escreva(numero * contador)
+        escreva(numero * contador);
         contador = contador + 1;
     até (contador > 10); 
 fim.
 ```
 
 
-
 # Repetição com variável de controle
+
+Nas estruturas de repetição anteriores, ocorrem casos em que torna difícil determinar o número de vezes em que o bloco será executado. Sabemos que ele será executado **enquanto uma condição é satisfeita** ou **até que uma condição seja satisfeita**. Por exemplo, podemos executar um bloco que solicita a senha do usuário até que ele digite a senha corretamente. Quantas vezes esse bloco será executado? Não sabemos.
+
+Ao contrário dessas estrututras a estrutura com variável de controle sempre **repete a execução um determinado bloco por um número de vezes predeterminado.** Esta estrutura possui a seguinte sintaxe:
+
+```
+para v de inicio até final passo p faça
+   comando 1;
+   comando 2;
+   ...
+fimpara;
+```
+
+No exemplo acima, `v` é a variável de controle, `inicio` é o valor inicial da variável v, `final` é o valor final da variável v e `p` é o passo de incremento da variável v.
+
+
+## Exemplo de uso da estrutura de repetição com variável de controle
+
+Podemos reescrever nosso algoritmo da tabuada usando este comando da seguinte forma:
+
+```
+início
+    inteiro: numero, i;
+    leia(numero);
+    para i de 1 até 10 passo 1 faça:
+        escreva(numero * i)
+    fimpara.
+fim.
+```
+
 
 # Referências
 1. Lógica de programação.  FORBELLONE, A. L.  3. ed. São Paulo: Prentice Hall, 2005.
