@@ -20,8 +20,40 @@ O exemplo anterior funciona, porém não é muito prático. Podemos resolver est
 
 # Repetição com teste no início
 
+> A estrutura de repetição com teste no início permite que um trecho de código seja executado diversas vezes, porém, **antes de cada execução** a estrutura verifica se é "permitido" executar o mesmo trecho de código. [1]
+
+Esta estrutura possui a seguinte sintaxe:
+
+```
+enquanto <condição> faça
+    comando1;
+    comando2;
+    … 
+fimenquanto;
+```
+No exemplo acima, enquanto a `<condição>` for verdadeira os comandos 1, 2, ... serão executados. É importante lembrar que todo laço de repetição deve ter um ponto de parada​, caso contrário, ele será executado eternamente. Para que o laço não execute eternamente, o bloco de sentenças precisa modificar o estado do sistema de forma a afetar justamente as características testadas na condição. Por exemplo, se eu vou executar um trecho de código cuja condição é: `enquanto contador <= 10 faça`, o valor da variável `contador` deve ser alterado dentro do trecho que é repetido.
+
+Podemos reescrever nosso algoritmo da tabuada usando comandos de repetição da seguinte forma:
+
+```
+início
+    inteiro: numero, contador;
+    contador = 1;
+    leia(numero);
+    enquanto contador <= 10 faça:
+        escreva(numero * contador)
+        contador = contador + 1;
+    fimpara.
+fim.
+```
+
+
 # Repetição com teste no final
 
 # Repetição com variável de controle
+
+# Referências
+1. Lógica de programação.  FORBELLONE, A. L.  3. ed. São Paulo: Prentice Hall, 2005.
+
 
 
