@@ -50,6 +50,34 @@ fim.
 
 # Repetição com teste no final
 
+A estrutura de repetição com teste no final é muito parecida com a estrutura vista anteriormente, porém ela sempre executa um trecho de código **ao menos uma vez**, e após a primeira execução avalia se o trecho de código deve ou não continuar a ser executado. Esta estrutura possui a seguinte sintaxe:
+
+```
+repita
+    comando 1;
+    comando 2;
+    ...
+até <condição>;
+```
+No exemplo acima, os comandos 1, 2, ... serão executados até que `<condição>` se torne **verdadeira**.
+
+Podemos reescrever nosso algoritmo da tabuada usando este comando da seguinte forma:
+
+```
+início
+    inteiro: numero, contador;
+    contador = 1;
+
+    leia(numero);
+    repita
+    escreva(numero * contador)
+        contador = contador + 1;
+    até (contador > 10); 
+fim.
+```
+
+
+
 # Repetição com variável de controle
 
 # Referências
