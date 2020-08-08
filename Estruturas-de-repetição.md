@@ -18,6 +18,11 @@ fim.
 ```
 O exemplo anterior funciona, porém não é muito prático. Podemos resolver este problema da tabuada em poucas linhas de código usando **comandos de repetição**, também são conhecidos por _loops_. Os loops permitem que um certo trecho do código seja repetido um certo número de vezes.  
 
+Estruturas de repetição que iremos estudar:
+1. [Repetição com teste no início ](#repetição-com-teste-no-início)
+2. [Repetição com teste no final](#repetição-com-teste-no-final)
+3. [Repetição com variável de controle](#repetição-com-variável-de-controle)
+
 # Repetição com teste no início 
 
 > A estrutura de repetição com teste no início permite que um trecho de código seja executado diversas vezes, porém, **antes de cada execução** a estrutura verifica se é "permitido" executar o mesmo trecho de código. [1]
