@@ -4,21 +4,20 @@ Imagine que você precisa escrever um algoritmo que imprima a tabuada de um dete
 início
 	inteiro: numero;
 	leia(numero);
-	escreva(numero * 1) 
-	escreva(numero * 2)
-	escreva(numero * 3)
-	escreva(numero * 4)
-	escreva(numero * 5)
-	escreva(numero * 6)
-	escreva(numero * 7)
-	escreva(numero * 8)
-	escreva(numero * 9)
-	escreva(numero * 10)
+	escreva(numero * 1);
+	escreva(numero * 2);
+	escreva(numero * 3);
+	escreva(numero * 4);
+	escreva(numero * 5);
+	escreva(numero * 6);
+	escreva(numero * 7);
+	escreva(numero * 8);
+	escreva(numero * 9);
+	escreva(numero * 10);
 fim.
 ```
-O exemplo anterior funciona, porém não é muito prático. Podemos resolver este problema da tabuada em poucas linhas de código usando **comandos de repetição**, também são conhecidos por _loops_. Os loops permitem que um certo trecho do código seja repetido um certo número de vezes.  
+O exemplo anterior funciona, porém não é muito prático. Podemos resolver este problema da tabuada em poucas linhas de código usando **comandos de repetição**, também conhecidos por _loops_. Os loops permitem que um trecho do código seja repetido um certo número de vezes. Iremos estudas as seguintes estruturas de repetição: 
 
-Estruturas de repetição que iremos estudar:
 1. [Repetição com teste no início ](#repetição-com-teste-no-início)
 2. [Repetição com teste no final](#repetição-com-teste-no-final)
 3. [Repetição com variável de controle](#repetição-com-variável-de-controle)
@@ -36,11 +35,12 @@ enquanto <condição> faça:
     ...
 fimenquanto;
 ```
-No exemplo acima, enquanto a `<condição>` for verdadeira os comandos 1, 2, ... serão executados. É importante lembrar que todo laço de repetição deve ter um ponto de parada​, caso contrário, ele será executado eternamente. Para que o laço não execute eternamente, o bloco de sentenças precisa modificar o estado do sistema de forma a afetar justamente as características testadas na condição. Por exemplo, se eu vou executar um trecho de código cuja condição é: `enquanto contador <= 10 faça`, o valor da variável `contador` deve ser alterado dentro do trecho que é repetido.
+No exemplo acima, enquanto a `<condição>` for verdadeira os comandos 1, 2, ... serão executados. É importante lembrar que todo laço de repetição deve ter um **ponto de parada​**, caso contrário, ele será executado eternamente! Para que o laço não execute eternamente, o bloco de sentenças precisa modificar o estado do sistema de forma a afetar justamente as características testadas na condição. Por exemplo, se eu vou executar um trecho de código cuja condição é: `enquanto contador <= 10 faça`, o valor da variável `contador` deve ser alterado dentro do trecho de código que é repetido.
+
 
 ## Exemplo de uso da estrutura de repetição com teste no início
 
-Podemos reescrever nosso algoritmo da tabuada usando comandos de repetição da seguinte forma:
+Podemos reescrever nosso algoritmo da tabuada usando o comando de repetição com teste no início da seguinte forma:
 
 ```
 início
@@ -66,12 +66,12 @@ repita
     ...
 até <condição>;
 ```
-No exemplo acima, os comandos 1, 2, ... serão executados até que `<condição>` se torne **verdadeira**.
+No exemplo acima, os comandos 1, 2, ... serão executados até que a `<condição>` se torne **verdadeira**.
 
 
 ## Exemplo de uso da estrutura de repetição com teste no final
 
-Podemos reescrever nosso algoritmo da tabuada usando este comando da seguinte forma:
+Podemos reescrever nosso algoritmo da tabuada usando o comando com de repetição teste no final da seguinte forma:
 
 ```
 início
@@ -89,7 +89,7 @@ fim.
 
 # Repetição com variável de controle
 
-Nas estruturas de repetição anteriores, ocorrem casos em que torna difícil determinar o número de vezes em que o bloco será executado. Sabemos que ele será executado **enquanto uma condição é satisfeita** ou **até que uma condição seja satisfeita**. Por exemplo, podemos executar um bloco que solicita a senha do usuário até que ele digite a senha corretamente. Quantas vezes esse bloco será executado? Não sabemos.
+Nas estruturas de repetições anteriores, ocorrem casos em que é difícil determinar o número de vezes em que o bloco será executado. Sabemos que ele será executado **enquanto uma condição é satisfeita** ou **até que uma condição seja satisfeita**. Por exemplo, podemos executar um bloco que solicita a senha do usuário até que ele digite a senha corretamente. Quantas vezes esse bloco será executado? Não sabemos.
 
 Ao contrário dessas estrututras a estrutura com variável de controle sempre **repete a execução um determinado bloco por um número de vezes predeterminado.** Esta estrutura possui a seguinte sintaxe:
 
@@ -106,14 +106,14 @@ No exemplo acima, `v` é a variável de controle, `inicio` é o valor inicial da
 
 ## Exemplo de uso da estrutura de repetição com variável de controle
 
-Podemos reescrever nosso algoritmo da tabuada usando este comando da seguinte forma:
+Podemos reescrever nosso algoritmo da tabuada usando este o comando de repetição com variável de controle da seguinte forma:
 
 ```
 início
     inteiro: numero, i;
     leia(numero);
     para i de 1 até 10 passo 1 faça:
-        escreva(numero * i)
+        escreva(numero * i);
     fimpara.
 fim.
 ```
