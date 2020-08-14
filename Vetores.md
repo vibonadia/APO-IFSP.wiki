@@ -95,11 +95,11 @@ inicio
 	
 	// Lê 50 nomes informados pelo usuário e armazena cada um deles em uma posição do vetor.
 	para i de 1 até 50 passo 1 faça:
-        leia(vetor_convidados[i]);
-    fimpara.
+            leia(vetor_convidados[i]);
+        fimpara.
 	
 fim.
-
+```
 
 
 
