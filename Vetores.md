@@ -21,6 +21,8 @@ Imagine o seguinte problema: você precisa criar um algoritmo que irá ajudar na
 
 Como dito anteriormente, um vetor é uma estrutura unidimensional, ou seja, de uma única dimensão. Podemos fazer uma analogia de um vetor coma tabela que possui um única linha, cada célula dessa tabela armazena uma informação do conjunto de informações que o vetor armaznea. A Figura a seguir ilustra a diferença entre uma única variável de um tipo primitivo e um vetor:
 
+![Imagem comparativa entre uma variável primitiva e um vetor.](https://github.com/vibonadia/APO-IFSP/blob/master/Imagens/tipo-primitivo-vs-vetor.png)
+
 
 # Como criar um vetor
 
@@ -75,6 +77,9 @@ escreva(vetor_convidados[1]); // imprime na tela o conteúdo armazenado na prime
 ```
 
 **IMPORTANTE:** tentar acessar uma posição do vetor que não existe pode causar um comportamento anômalo no programa. Fique sempre atento aos índices do vetor!!!
+
+
+![Ilustração dos índices de um vetor.](https://github.com/vibonadia/APO-IFSP/blob/master/Imagens/vetor-generico.png)
 
 # Percorrendo todos os elementos de um vetor
 
