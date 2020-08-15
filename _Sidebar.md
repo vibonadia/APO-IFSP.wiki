@@ -9,3 +9,5 @@
 ## [Condicionais](https://github.com/vibonadia/APO-IFSP/wiki/Condicionais)
 
 ## [Estruturas de Repetição](https://github.com/vibonadia/APO-IFSP/wiki/Estruturas-de-repeti%C3%A7%C3%A3o)
+
+## [Vetores](https://github.com/vibonadia/APO-IFSP/wiki/Vetores)
